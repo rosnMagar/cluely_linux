@@ -1,0 +1,52 @@
+# ----------------------------
+# Python / PyQt
+# ----------------------------
+
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions / compiled libraries
+*.so
+*.dylib
+*.dll
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# Virtual environments / environment folders
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Qt / PyQt specific / UI files
+*.pyc
+*.pycache
+# If using Qt Designer .ui files that are converted, you might include or ignore generated Python UI code
+# Optionally ignore generated ui_*.py files if built
+# ui_*.py
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Qt Creator / project files
+*.pro.user*
+*.user*
+*.creator.*
+*.qbs.user*
+
+# Logs & misc
+*.log
+*.txt~
+*.bak

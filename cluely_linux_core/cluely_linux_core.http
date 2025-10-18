@@ -1,0 +1,6 @@
+@cluely_linux_core_HostAddress = http://localhost:5163
+
+GET {{cluely_linux_core_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

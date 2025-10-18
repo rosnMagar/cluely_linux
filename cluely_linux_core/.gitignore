@@ -1,0 +1,58 @@
+# ----------------------------
+# .NET / Visual Studio / SDK
+# ----------------------------
+
+## Ignore Visual Studio temporary / user files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vs/
+
+## Build results
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Rr]eleases/
+build/
+bld/
+x64/
+x86/
+*_i.c
+*_p.c
+*.ilk
+*.meta
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+
+## Tools
+.nuget/
+packages/
+.vscode/
+
+## OS & misc
+*.DS_Store
+*.swp
+*~  
+.project.lock.json
+artifacts/
+logs/
+
+# If using the new container publishing (in .NET 8/9), you might want to ignore intermediate container files
+Dockerfile*
+docker-compose*
+*.dockerignore
+
+# Configuration files you might want to include, but be careful with secrets
+# appsettings.*.json
+# secrets.json 
+
